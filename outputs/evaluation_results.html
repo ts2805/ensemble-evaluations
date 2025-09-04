@@ -1,0 +1,56 @@
+
+    <html>
+    <head>
+        <meta charset="UTF-8">
+        <style>
+            table {
+                width: 100%;
+                border-collapse: collapse;
+                font-family: monospace;
+                font-size: 13px;
+            }
+            th, td {
+                border: 1px solid #ccc;
+                padding: 8px;
+                vertical-align: top;
+                text-align: left;
+            }
+            pre {
+                white-space: pre-wrap;
+                word-wrap: break-word;
+                margin: 0;
+            }
+            th {
+                background-color: #f2f2f2;
+            }
+        </style>
+    </head>
+    <body>
+        <h2>Evaluation Results</h2>
+        <table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>CPD Input</th>
+      <th>Expected Output</th>
+      <th>Actual Output</th>
+      <th>QA Result</th>
+      <th>QA Reasoning</th>
+      <th>Hallucination Result</th>
+      <th>Hallucination Reasoning</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><pre>{"CPD Activity": "625bc6d1-63bb-ee11-a81c-6045bd0c5473", "Modified On": "2024-01-25 09:26:30", "Date": "2024-01-15", "Activity Type": "Other", "Topic": "Business/Practice", "Mandatory?": "No", "What I Learned": "KTP Residential Course in management. Course recognised by the chartered management institute. 4 days of learning. Undertook Belbin form to recognise strengths, was given advice on team management and how to lead a team. I will go on the second part of the course in March"}</pre></td>
+      <td><pre>{\n  "outcome": "Needs Action",\n  "justification": "The reflection primarily describes the activity itself rather than articulating specific lessons learned. While it mentions Belbin forms and team management advice, it doesn't explain what specific insights were gained, how these learnings have influenced the registrant's competency, or how they might apply this knowledge in their architectural practice. The mention of a future course is positive but doesn't substitute for reflecting on the application of current learning. To meet requirements, the reflection should include specific lessons learned and how they will be applied to architectural practice."\n}</pre></td>
+      <td><pre>{\n  "outcome": "Needs Action",\n  "justification": "The reflection primarily describes the activity itself rather than demonstrating clear lessons learned. While it mentions Belbin forms and receiving advice on team management, it doesn't articulate specific insights gained or how this knowledge will be applied to practice. There's no explanation of how this learning has influenced the registrant's competency or how they plan to implement the management techniques in their work. The mention of attending a future course is informative but doesn't constitute reflection on learning."\n}</pre></td>
+      <td>correct</td>
+      <td>Here is my step-by-step explanation for determining if the given answer is correct or incorrect:\n\n1. Read the question carefully to understand what is being asked. In this case, the question is asking for a reflection on what was learned from a CPD activity, specifically insights gained and how the learning will be applied to architectural practice.\n\n2. Read the reference text, which provides guidance on what constitutes an acceptable reflection. Key points are that the reflection should articulate specific lessons learned, explain how these learnings influenced the registrant's competency, and describe how the knowledge will be applied in architectural practice.\n\n3. Read the given answer and compare it to the requirements outlined in the reference text.\n\n4. The answer acknowledges that the reflection primarily describes the activity itself rather than demonstrating clear lessons learned. This aligns with the reference text's critique.\n\n5. The answer notes that while the reflection mentions Belbin forms and team management advice, it doesn't articulate specific insights gained or how this knowledge will be applied to practice. This also matches the reference text's feedback.\n\n6. The answer highlights that there is no explanation of how the learning influenced the registrant's competency or how they plan to implement the management techniques. Again, this is consistent with the reference text's assessment.\n\n7. Both the answer and reference text acknowledge the mention of a future course but state that this doesn't constitute reflection on the current learning.\n\n8. Overall, the given answer accurately summarizes the shortcomings of the reflection as outlined in the reference text, capturing the key points that specific lessons learned, influence on competency, and application to practice are lacking.\n\nLABEL: correct</td>
+      <td>factual</td>
+      <td>Here is my step-by-step explanation for determining if the answer is factual or hallucinated:\n\n1. Read the query carefully to understand what information is being asked about. In this case, the query is a reflection on a CPD activity related to a management course.\n\n2. Read the reference text thoroughly. This provides the factual information that the answer should be based on. The reference text critiques the reflection, stating that it lacks details on specific lessons learned and how they will be applied to architectural practice.\n\n3. Read the answer text carefully and compare it to the reference text line-by-line. Look for any statements in the answer that contradict the reference text or include information not present in the reference.\n\n4. The first few sentences of the answer align with the reference text, critiquing the lack of articulated lessons learned. \n\n5. The statement "it doesn't articulate specific insights gained or how this knowledge will be applied to practice" matches the critique in the reference.\n\n6. The last sentence about mentioning a future course but not reflecting on current learning is also present in the reference text.\n\n7. After this line-by-line comparison, I could not find any statements in the answer that contradict or hallucinate information beyond what is stated in the reference text.\n\nLABEL: factual</td>
+    </tr>
+  </tbody>
+</table>
+    </body>
+    </html>
+    

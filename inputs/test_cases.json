@@ -1,0 +1,18 @@
+[
+    {
+        "input": {
+            "CPD Activity": "625bc6d1-63bb-ee11-a81c-6045bd0c5473",
+            "Modified On": "2024-01-25 09:26:30",
+            "Date": "2024-01-15",
+            "Activity Type": "Other",
+            "Topic": "Business/Practice",
+            "Mandatory?": "No",
+            "What I Learned":
+                "KTP Residential Course in management. Course recognised by the chartered management institute. 4 days of learning. Undertook Belbin form to recognise strengths, was given advice on team management and how to lead a team. I will go on the second part of the course in March"
+        },
+        "expected":{
+            "outcome": "Needs Action", 
+            "justification": "The reflection primarily describes the activity itself rather than articulating specific lessons learned. While it mentions Belbin forms and team management advice, it doesn't explain what specific insights were gained, how these learnings have influenced the registrant's competency, or how they might apply this knowledge in their architectural practice. The mention of a future course is positive but doesn't substitute for reflecting on the application of current learning. To meet requirements, the reflection should include specific lessons learned and how they will be applied to architectural practice."
+            }
+    }
+]
